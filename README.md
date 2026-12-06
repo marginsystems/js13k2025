@@ -41,3 +41,7 @@ music: https://github.com/phoboslab/pl_synth
 color palette: https://lospec.com/palette-list/lemonade
 
 assets: https://nonemo.itch.io/farm-jump-asset-kit
+
+## Open Web Arcade build
+
+`dist/` is the static build that Open Web Arcade hosts at https://openwebarcade.com/games/non-mewtonian-cat: the output of `node scripts/build.js` (esbuild, without the roadroller and zip steps). The game is unchanged. Non-mewtonian cat is by Mohammed Saud (GPL-3.0, see `LICENSE`); upstream is https://github.com/rottencandy/js13k2025.
